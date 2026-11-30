@@ -5,7 +5,7 @@ titel: "The Enlightenment as a movement - three ways of reading an era"
 status: ripe
 tags: [Enlightenment, eighteenth-century, reason, toleration, public-sphere, radical-Enlightenment, history-of-ideas]
 bronnen: []
-gerelateerd: ["[[The public sphere - how coffeehouses printing presses and societies made a judging public]]", "[[Spinoza and the one substance - God or nature]]", "[[Locke and the tabula rasa - the beginning of empiricism]]", "[[Leibniz and the monads - the best of all possible worlds]]", "[[Hume and the limit of empiricism - scepticism habit and the disappearing self]]", "[[Kant and the Copernican revolution - how the mind shapes the world]]", "[[Philosophy and its institutional context - why secular thinking needed a safe haven]]", "[[Religion as plausibility structure - Peter Berger and the social construction of sacredness]]"]
+gerelateerd: ["[[Radical and moderate Enlightenment - Israel's thesis on Spinoza and the two currents]]", "[[Bayle and critical doubt - how an exile in Rotterdam built the arsenal of the Enlightenment]]", "[[The public sphere - how coffeehouses printing presses and societies made a judging public]]", "[[Spinoza and the one substance - God or nature]]", "[[Locke and the tabula rasa - the beginning of empiricism]]", "[[Leibniz and the monads - the best of all possible worlds]]", "[[Hume and the limit of empiricism - scepticism habit and the disappearing self]]", "[[Kant and the Copernican revolution - how the mind shapes the world]]", "[[Philosophy and its institutional context - why secular thinking needed a safe haven]]", "[[Religion as plausibility structure - Peter Berger and the social construction of sacredness]]"]
 concept_of_day_eligible: true
 last_shown: null
 aangemaakt: 2026-11-26

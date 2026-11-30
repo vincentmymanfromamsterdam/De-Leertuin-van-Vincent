@@ -5,7 +5,7 @@ titel: "The public sphere - how coffeehouses, printing presses and societies mad
 status: ripe
 tags: [Enlightenment, public-sphere, Habermas, Republic-of-Letters, printing, censorship, Dutch-Republic, sociology-of-knowledge]
 bronnen: []
-gerelateerd: ["[[The Enlightenment as a movement - three ways of reading an era]]", "[[Philosophy and its institutional context - why secular thinking needed a safe haven]]", "[[Spinoza and the one substance - God or nature]]", "[[Locke and the tabula rasa - the beginning of empiricism]]", "[[Religion as plausibility structure - Peter Berger and the social construction of sacredness]]", "[[Paradigm and scientific revolution - Thomas Kuhn and the social structure of knowledge]]"]
+gerelateerd: ["[[Radical and moderate Enlightenment - Israel's thesis on Spinoza and the two currents]]", "[[Bayle and critical doubt - how an exile in Rotterdam built the arsenal of the Enlightenment]]", "[[The Enlightenment as a movement - three ways of reading an era]]", "[[Philosophy and its institutional context - why secular thinking needed a safe haven]]", "[[Spinoza and the one substance - God or nature]]", "[[Locke and the tabula rasa - the beginning of empiricism]]", "[[Religion as plausibility structure - Peter Berger and the social construction of sacredness]]", "[[Paradigm and scientific revolution - Thomas Kuhn and the social structure of knowledge]]"]
 concept_of_day_eligible: true
 last_shown: null
 aangemaakt: 2026-11-26

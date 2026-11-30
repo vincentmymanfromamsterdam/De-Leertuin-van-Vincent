@@ -5,7 +5,7 @@ titel: "De publieke sfeer - hoe koffiehuizen, drukpersen en genootschappen een o
 status: ripe
 tags: [Verlichting, publieke-sfeer, Habermas, Republiek-der-Letteren, boekdrukkunst, censuur, Nederlandse-Republiek, kennissociologie]
 bronnen: []
-gerelateerd: ["[[De Verlichting als beweging - drie manieren om een tijdperk te lezen]]", "[[Filosofie en haar institutionele context - waarom seculier denken een vrijhaven nodig had]]", "[[Spinoza en de ene substantie - God of natuur]]", "[[Locke en de tabula rasa - het begin van het empirisme]]", "[[Religie als plausibility structure - Peter Berger en de sociale constructie van heiligheid]]", "[[Paradigma en wetenschappelijke revolutie - Thomas Kuhn en de sociale structuur van kennis]]"]
+gerelateerd: ["[[Radicale en gematigde Verlichting - Israels these over Spinoza en de twee stromingen]]", "[[Bayle en de kritische twijfel - hoe een balling in Rotterdam het arsenaal van de Verlichting bouwde]]", "[[De Verlichting als beweging - drie manieren om een tijdperk te lezen]]", "[[Filosofie en haar institutionele context - waarom seculier denken een vrijhaven nodig had]]", "[[Spinoza en de ene substantie - God of natuur]]", "[[Locke en de tabula rasa - het begin van het empirisme]]", "[[Religie als plausibility structure - Peter Berger en de sociale constructie van heiligheid]]", "[[Paradigma en wetenschappelijke revolutie - Thomas Kuhn en de sociale structuur van kennis]]"]
 concept_of_day_eligible: true
 last_shown: null
 aangemaakt: 2026-11-26
