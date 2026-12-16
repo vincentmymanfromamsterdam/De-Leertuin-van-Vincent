@@ -9,19 +9,20 @@ gerelateerd: ["[[De levensloop van sterren - hoe massa bepaalt wat een ster word
 concept_of_day_eligible: true
 last_shown: null
 aangemaakt: 2026-12-02
+herzien: 2026-12-15
 ---
 
 # Neutronensterren - kernmaterie op sterformaat en het onbekende binnenste
 
 ## Kern
-Een **neutronenster** is de ineengestorte kern van een zware ster: anderhalf tot ruim twee keer de massa van de zon in een bol van ongeveer vijfentwintig kilometer doorsnee. Het is de dichtste vorm van materie die we kunnen waarnemen. Atoomkernen bestaan er niet meer als losse eenheden; de ster is in feite één reusachtige atoomkern, bijeengehouden door zwaartekracht. Wat haar tegen verdere ineenstorting beschermt, is kwantummechanica: neutronen kunnen niet dezelfde toestand delen, en op korte afstand stoot de **sterke kernkracht** ze hard af. Het binnenste gedraagt zich als een **supervloeistof** zonder wrijving. Veel neutronensterren zien we als **pulsar**: een snel draaiende magneet waarvan de stralingsbundels als een vuurtoren langs de aarde zwaaien. Wat er in het centrum gebeurt, bij dichtheden die geen laboratorium haalt, is onbekend. Massa's, stralen en zwaartekrachtgolven van botsende neutronensterren perken de mogelijkheden stap voor stap in.
+Een **neutronenster** is de ineengestorte kern van een zware ster: anderhalf tot ruim twee keer de massa van de zon in een bol van ongeveer vijfentwintig kilometer doorsnee. Het is de dichtste vorm van materie die we kunnen waarnemen. Atoomkernen bestaan er niet meer als losse eenheden; de ster is in feite één reusachtige atoomkern, bijeengehouden door zwaartekracht. Wat haar tegen verdere ineenstorting beschermt, is kwantummechanica: neutronen kunnen niet dezelfde toestand delen, en op korte afstand stoot de **sterke kernkracht** ze hard af. Het binnenste gedraagt zich als een **supervloeistof** zonder wrijving. Veel neutronensterren zien we als **pulsar**: een snel draaiende magneet waarvan de stralingsbundels als een vuurtoren langs de aarde zwaaien. Een alleenstaande neutronenster is een eindstadium: ze koelt af, remt af en dooft uit, maar blijft bestaan. Wat er in het centrum gebeurt, bij dichtheden die geen laboratorium haalt, is onbekend. Massa's, stralen en zwaartekrachtgolven van botsende neutronensterren perken de mogelijkheden stap voor stap in.
 
 ## Uitleg
 
 **Getallen om het te plaatsen.**
 
 - **Dichtheid.** Een theelepel neutronenstermaterie weegt ruim een miljard ton. In het centrum is de dichtheid enkele malen groter dan in een atoomkern.
-- **Zwaartekracht.** Aan het oppervlak is ze honderd miljard keer sterker dan op aarde. De ontsnappingssnelheid is een derde tot de helft van de lichtsnelheid. Licht buigt zo sterk af dat je vanaf één kant meer dan de helft van het oppervlak ziet.
+- **Zwaartekracht.** Aan het oppervlak is ze honderd miljard keer sterker dan op aarde. De ontsnappingssnelheid is ruim de helft tot twee derde van de lichtsnelheid. Licht dat schuin vertrekt, buigt zo sterk af dat je vanaf één kant ongeveer driekwart van het oppervlak ziet. Licht dat ontsnapt, verliest ongeveer twintig procent van zijn energie, en een klok op het oppervlak loopt evenveel trager dan bij ons.
 - **Aantal.** Er zijn ruim drieduizend pulsars bekend. In de Melkweg zijn er naar schatting honderden miljoenen neutronensterren, de meeste onzichtbaar.
 
 Het idee is ouder dan de waarneming. Twee jaar na de ontdekking van het neutron stelden Walter Baade en Fritz Zwicky in 1934 voor dat een supernova een ster van neutronen achterlaat. In 1967 vond de promovenda Jocelyn Bell in Cambridge een radiosignaal dat elke 1,3 seconde tikte. De Nobelprijs ging in 1974 naar haar begeleider.
@@ -65,6 +66,23 @@ Bij de ineenstorting blijven draaiing en magneetveld behouden en worden ze samen
 - **Magnetars** hebben een veld dat nog duizend keer sterker is. Daar wordt het vacuüm zelf merkbaar: volgens de kwantumtheorie gedraagt lege ruimte zich in zo'n veld als een kristal dat licht polariseert. Metingen aan röntgenstraling geven daar aanwijzingen voor.
 
 Millisecondepulsars tikken zo regelmatig dat ze met atoomklokken wedijveren. Een dubbelpulsar leverde in de jaren zeventig het eerste bewijs dat [[Wat gravitatiegolven onthullen - zwart-gat-fusies en de zwervende reuzen|zwaartekrachtgolven]] bestaan, omdat de baan precies zo snel kromp als Einstein voorspelde.
+
+**De levensloop van een neutronenster.**
+
+Een neutronenster die alleen staat, is een eindstadium. Ze verandert nog wel, in drie opzichten.
+
+- **Ze koelt af.** Bij de geboorte is ze honderd miljard graden. Neutrino's voeren de warmte zo snel af dat het oppervlak na een paar duizend jaar nog een miljoen graden is. Daarna straalt ze haar warmte uit als röntgenlicht en wordt ze over miljoenen jaren onzichtbaar.
+- **Ze remt af.** De straling wordt betaald uit de draaiing. De Krabpulsar draait dertig keer per seconde en wordt elke dag 36 miljardste seconde trager. Het vermogen dat daarbij vrijkomt, is honderdduizend keer dat van de zon en laat de hele Krabnevel gloeien.
+- **Ze dooft uit als pulsar.** Na tien tot honderd miljoen jaar draait ze nog eens per paar seconden. Het elektrische veld is dan te zwak om deeltjes te versnellen, en de radiobundel stopt. Millisecondepulsars zijn de uitzondering: hun magneetveld is tienduizend keer zwakker, dus ze verliezen nauwelijks draaiing en tikken miljarden jaren door.
+
+Wat overblijft is een koude, donkere, langzaam draaiende bol. De meeste neutronensterren in de Melkweg zijn zo. Er is geen proces bekend waardoor zo'n ster vanzelf uiteenvalt of ineenstort.
+
+Een neutronenster kan wel alsnog een zwart gat worden als ze over de grens van ruim twee zonsmassa's komt. Dat kan op vier manieren.
+
+- **Gas van een begeleider** dat zich op de ster ophoopt.
+- **Een botsing** met een andere neutronenster. Bij de botsing van 2017 stortte het resultaat vermoedelijk binnen een seconde ineen.
+- **Terugvallend puin** in de uren na de supernova.
+- **Afremmen.** Een ster die heel snel draait, kan tot ongeveer twintig procent zwaarder zijn dan de grens voor een stilstaande ster, omdat de draaiing haar helpt dragen. Remt ze af, dan valt die steun weg. Zulke sterren ontstaan waarschijnlijk bij botsingen en leven seconden tot uren. Er zijn aanwijzingen voor in het nagloeien van gammaflitsen.
 
 **Het onbekende binnenste.**
 

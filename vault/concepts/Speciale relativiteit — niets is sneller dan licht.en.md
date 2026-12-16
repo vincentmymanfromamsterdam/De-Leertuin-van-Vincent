@@ -5,7 +5,7 @@ titel: "Special relativity — nothing is faster than light"
 status: ripe
 tags: [relativity, einstein, light, time, space]
 bronnen: ["[[Six Easy Pieces - Feynman]]", "[[Biggest Ideas - Carroll]]", "[[Cosmos - Sagan]]"]
-gerelateerd: ["[[The arrow of time]]", "[[Redshift]]", "[[Kepler's laws]]"]
+gerelateerd: ["[[Simultaneity and the light cone - why the present is not a universe-wide moment]]", "[[Spacetime and proper time - what all observers agree on]]", "[[The arrow of time]]", "[[Redshift]]", "[[Kepler's laws]]"]
 concept_of_day_eligible: true
 last_shown: null
 aangemaakt: 2026-04-29

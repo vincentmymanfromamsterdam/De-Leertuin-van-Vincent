@@ -9,19 +9,20 @@ gerelateerd: ["[[The life of stars - how mass determines what a star becomes and
 concept_of_day_eligible: true
 last_shown: null
 aangemaakt: 2026-12-02
+herzien: 2026-12-15
 ---
 
 # Neutron stars - nuclear matter on a stellar scale and the unknown interior
 
 ## Core
-A **neutron star** is the collapsed core of a heavy star: one and a half to just over two times the mass of the Sun in a ball about twenty-five kilometres across. It is the densest form of matter we can observe. Atomic nuclei no longer exist there as separate units; the star is in effect one gigantic atomic nucleus, held together by gravity. What protects it against further collapse is quantum mechanics: neutrons cannot share the same state, and at short range the **strong nuclear force** repels them hard. The interior behaves as a **superfluid** without friction. We see many neutron stars as **pulsars**: rapidly spinning magnets whose beams of radiation sweep past the Earth like a lighthouse. What happens at the centre, at densities no laboratory reaches, is unknown. Masses, radii and gravitational waves from colliding neutron stars are narrowing the possibilities step by step.
+A **neutron star** is the collapsed core of a heavy star: one and a half to just over two times the mass of the Sun in a ball about twenty-five kilometres across. It is the densest form of matter we can observe. Atomic nuclei no longer exist there as separate units; the star is in effect one gigantic atomic nucleus, held together by gravity. What protects it against further collapse is quantum mechanics: neutrons cannot share the same state, and at short range the **strong nuclear force** repels them hard. The interior behaves as a **superfluid** without friction. We see many neutron stars as **pulsars**: rapidly spinning magnets whose beams of radiation sweep past the Earth like a lighthouse. A neutron star on its own is an end stage: it cools, slows down and fades, but it remains. What happens at the centre, at densities no laboratory reaches, is unknown. Masses, radii and gravitational waves from colliding neutron stars are narrowing the possibilities step by step.
 
 ## Explanation
 
 **Numbers to place it.**
 
 - **Density.** A teaspoon of neutron-star matter weighs over a billion tonnes. At the centre the density is several times greater than in an atomic nucleus.
-- **Gravity.** At the surface it is a hundred billion times stronger than on Earth. The escape velocity is a third to a half of the speed of light. Light bends so strongly that from one side you see more than half the surface.
+- **Gravity.** At the surface it is a hundred billion times stronger than on Earth. The escape velocity is over half to two thirds of the speed of light. Light that leaves at a slant bends so strongly that from one side you see about three quarters of the surface. Light that escapes loses about twenty per cent of its energy, and a clock on the surface runs slower than ours by the same amount.
 - **Number.** Over three thousand pulsars are known. The Milky Way is estimated to hold hundreds of millions of neutron stars, most of them invisible.
 
 The idea is older than the observation. Two years after the discovery of the neutron, Walter Baade and Fritz Zwicky proposed in 1934 that a supernova leaves behind a star of neutrons. In 1967 the doctoral student Jocelyn Bell in Cambridge found a radio signal ticking every 1.3 seconds. The Nobel Prize went to her supervisor in 1974.
@@ -65,6 +66,23 @@ In the collapse rotation and magnetic field are conserved and compressed.
 - **Magnetars** have a field a thousand times stronger still. There the vacuum itself becomes noticeable: according to quantum theory, empty space in such a field behaves like a crystal that polarises light. Measurements of X-rays give indications of this.
 
 Millisecond pulsars tick so regularly that they rival atomic clocks. A binary pulsar provided the first evidence in the 1970s that [[What gravitational waves reveal - black hole mergers and the wandering giants|gravitational waves]] exist, because its orbit shrank exactly as fast as Einstein predicted.
+
+**The life of a neutron star.**
+
+A neutron star on its own is an end stage. It still changes, in three respects.
+
+- **It cools.** At birth it is a hundred billion degrees. Neutrinos carry the heat off so fast that after a few thousand years the surface is down to a million degrees. After that it radiates its heat as X-rays and becomes invisible over millions of years.
+- **It slows down.** The radiation is paid for out of the rotation. The Crab pulsar spins thirty times a second and slows by 36 billionths of a second every day. The power released is a hundred thousand times that of the Sun and makes the whole Crab Nebula glow.
+- **It dies as a pulsar.** After ten to a hundred million years it turns once every few seconds. The electric field is then too weak to accelerate particles, and the radio beam stops. Millisecond pulsars are the exception: their magnetic field is ten thousand times weaker, so they lose hardly any rotation and tick on for billions of years.
+
+What remains is a cold, dark, slowly rotating ball. Most neutron stars in the Milky Way are like that. No process is known by which such a star falls apart or collapses of its own accord.
+
+A neutron star can still become a black hole if it passes the limit of just over two solar masses. That can happen in four ways.
+
+- **Gas from a companion** piling up on the star.
+- **A collision** with another neutron star. In the collision of 2017 the result presumably collapsed within a second.
+- **Debris falling back** in the hours after the supernova.
+- **Slowing down.** A star that spins very fast can be up to about twenty per cent heavier than the limit for a star at rest, because the rotation helps carry it. When it slows, that support falls away. Such stars probably form in collisions and live for seconds to hours. There are indications of this in the afterglow of gamma-ray bursts.
 
 **The unknown interior.**
 

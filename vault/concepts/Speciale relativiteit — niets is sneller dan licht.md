@@ -5,7 +5,7 @@ titel: "Speciale relativiteit — niets is sneller dan licht"
 status: ripe
 tags: [relativiteit, einstein, licht, tijd, ruimte]
 bronnen: ["[[Six Easy Pieces - Feynman]]", "[[Biggest Ideas - Carroll]]", "[[Cosmos - Sagan]]"]
-gerelateerd: ["[[De pijl van de tijd]]", "[[Roodverschuiving]]", "[[Keplers wetten]]"]
+gerelateerd: ["[[Gelijktijdigheid en de lichtkegel - waarom het heden geen heelalwijd moment is]]", "[[Ruimtetijd en eigen tijd - waar alle waarnemers het over eens zijn]]", "[[De pijl van de tijd]]", "[[Roodverschuiving]]", "[[Keplers wetten]]"]
 concept_of_day_eligible: true
 last_shown: null
 aangemaakt: 2026-04-29
